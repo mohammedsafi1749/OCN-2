@@ -1,4 +1,4 @@
-# Voltage---Current-Characteristics-of-LED/LASER
+# Ex No: 2 Voltage---Current-Characteristics-of-LED/LASER
 # Fiber Optic LED and LASER Characteristics
 
 ## AIM
@@ -55,32 +55,29 @@ Key points:
 
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
 
+<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
+
 ---
 
 ## TABULATION LED Characteristics (850 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+<img width="820" height="1280" alt="image" src="https://github.com/user-attachments/assets/ad5ee351-ab27-41c9-a85d-0a28d56bf6de" />
 
-<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
-
-## TABULATION LASER Characteristics (1310 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
 ---
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+
+## LASER: 
+
+<img width="679" height="1097" alt="image" src="https://github.com/user-attachments/assets/85561ce1-d1dc-4b96-9798-3a748039d56a" />
+
+## LED: 
+
+<img width="791" height="1241" alt="image" src="https://github.com/user-attachments/assets/2b1a5c2c-37cb-44d5-bfb8-4d296ce50a39" />
+
 
 ---
 
 ## RESULT
-- The VI characteristics of the fiber optic LED and LASER were studied.  
-
+- The VI characteristics of the fiber optic LED and LASER were studied.
+- 
