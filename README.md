@@ -61,22 +61,20 @@ Key points:
 
 ## TABULATION LED Characteristics (850 nm)
 
-<img width="820" height="1280" alt="image" src="https://github.com/user-attachments/assets/ad5ee351-ab27-41c9-a85d-0a28d56bf6de" />
+<img width="1568" height="1600" alt="image" src="https://github.com/user-attachments/assets/0c7e3419-1236-4eb8-9039-63501b890b16" />
 
 ---
+## TABULATION LASER Characteristics (850 nm)
+
+<img width="1600" height="1432" alt="image" src="https://github.com/user-attachments/assets/2f519822-c04f-4757-aa2a-55ef7fc7a208" />
+
 
 ## MODEL GRAPH
 
-## LASER: 
-
-<img width="679" height="1097" alt="image" src="https://github.com/user-attachments/assets/85561ce1-d1dc-4b96-9798-3a748039d56a" />
-
-## LED: 
-
-<img width="791" height="1241" alt="image" src="https://github.com/user-attachments/assets/2b1a5c2c-37cb-44d5-bfb8-4d296ce50a39" />
-
+<img width="1013" height="1330" alt="image" src="https://github.com/user-attachments/assets/257294d8-8c48-425c-882d-a84f98338d73" />
 
 ---
 
 ## RESULT
+
 - The VI characteristics of the fiber optic LED and LASER were studied.
